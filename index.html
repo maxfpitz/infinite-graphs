@@ -23,7 +23,7 @@
   /* the book: cover beside title and the first paragraph of the back cover */
   .book { display:flex; gap:2.2rem; align-items:flex-start; }
   .book figure { margin:0; flex:none; }
-  .book img { display:block; width:170px; height:auto; box-shadow:0 4px 18px rgba(0,0,0,.18); }
+  .book img { display:block; width:200px; height:auto; box-shadow:0 4px 18px rgba(0,0,0,.18); }
   .book figcaption { font-size:.8rem; color:var(--muted); margin-top:.4rem; }
   h1 { font-size:2.6rem; font-weight:normal; line-height:1.15; margin:0 0 .3rem; }
   .author { font-size:1.3rem; margin:0; }
@@ -46,7 +46,7 @@
 
   @media (max-width: 640px) {
     .book { flex-direction:column-reverse; gap:1.2rem; }
-    .book img { width:130px; }
+    .book img { width:150px; }
     h1 { font-size:2.1rem; }
     .tiles { grid-template-columns:1fr; }
   }
@@ -65,8 +65,7 @@
       ends and universal graphs.</p>
     </div>
     <figure>
-      <img src="cover.png" alt="Cover of Infinite Graphs (preliminary)" width="170" height="256">
-      <figcaption>Preliminary cover</figcaption>
+      <img src="cover.png" alt="Cover of Infinite Graphs" width="200" height="301">
     </figure>
   </section>
 
